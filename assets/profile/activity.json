@@ -1,19 +1,14 @@
 {
   "username": "yashsrivastava0",
   "source": "https://github.com/users/yashsrivastava0/contributions",
-  "as_of": "2026-12-13",
-  "window_start": "2026-09-21",
-  "window_end": "2026-12-13",
-  "total": 1615,
-  "active_days": 36,
-  "days_observed": 84,
-  "last_week_partial": false,
+  "as_of": "2026-12-15",
+  "window_start": "2026-09-28",
+  "window_end": "2026-12-15",
+  "total": 1451,
+  "active_days": 32,
+  "days_observed": 79,
+  "last_week_partial": true,
   "weekly": [
-    {
-      "start": "2026-09-21",
-      "end": "2026-09-27",
-      "count": 172
-    },
     {
       "start": "2026-09-28",
       "end": "2026-10-04",
@@ -68,37 +63,14 @@
       "start": "2026-12-07",
       "end": "2026-12-13",
       "count": 1053
+    },
+    {
+      "start": "2026-12-14",
+      "end": "2026-12-15",
+      "count": 8
     }
   ],
   "daily": [
-    {
-      "date": "2026-09-21",
-      "count": 38
-    },
-    {
-      "date": "2026-09-22",
-      "count": 101
-    },
-    {
-      "date": "2026-09-23",
-      "count": 8
-    },
-    {
-      "date": "2026-09-24",
-      "count": 13
-    },
-    {
-      "date": "2026-09-25",
-      "count": 4
-    },
-    {
-      "date": "2026-09-26",
-      "count": 0
-    },
-    {
-      "date": "2026-09-27",
-      "count": 8
-    },
     {
       "date": "2026-09-28",
       "count": 0
@@ -406,6 +378,14 @@
     {
       "date": "2026-12-13",
       "count": 48
+    },
+    {
+      "date": "2026-12-14",
+      "count": 4
+    },
+    {
+      "date": "2026-12-15",
+      "count": 4
     }
   ]
 }
