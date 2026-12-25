@@ -1,23 +1,23 @@
 {
   "username": "yashsrivastava0",
   "source": "https://github.com/users/yashsrivastava0/contributions",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "window_start": "2026-10-05",
-  "window_end": "2026-12-24",
-  "total": 1345,
-  "active_days": 28,
-  "days_observed": 81,
+  "window_end": "2026-12-25",
+  "total": 2105,
+  "active_days": 31,
+  "days_observed": 82,
   "last_week_partial": true,
   "weekly": [
     {
       "start": "2026-10-05",
       "end": "2026-10-11",
-      "count": 66
+      "count": 67
     },
     {
       "start": "2026-10-12",
       "end": "2026-10-18",
-      "count": 12
+      "count": 69
     },
     {
       "start": "2026-10-19",
@@ -42,7 +42,7 @@
     {
       "start": "2026-11-16",
       "end": "2026-11-22",
-      "count": 2
+      "count": 3
     },
     {
       "start": "2026-11-23",
@@ -57,17 +57,17 @@
     {
       "start": "2026-12-07",
       "end": "2026-12-13",
-      "count": 1053
+      "count": 1054
     },
     {
       "start": "2026-12-14",
       "end": "2026-12-20",
-      "count": 8
+      "count": 33
     },
     {
       "start": "2026-12-21",
-      "end": "2026-12-24",
-      "count": 18
+      "end": "2026-12-25",
+      "count": 693
     }
   ],
   "daily": [
@@ -85,7 +85,7 @@
     },
     {
       "date": "2026-10-08",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2026-10-09",
@@ -117,7 +117,7 @@
     },
     {
       "date": "2026-10-16",
-      "count": 1
+      "count": 58
     },
     {
       "date": "2026-10-17",
@@ -257,7 +257,7 @@
     },
     {
       "date": "2026-11-20",
-      "count": 2
+      "count": 3
     },
     {
       "date": "2026-11-21",
@@ -329,7 +329,7 @@
     },
     {
       "date": "2026-12-08",
-      "count": 39
+      "count": 40
     },
     {
       "date": "2026-12-09",
@@ -377,7 +377,7 @@
     },
     {
       "date": "2026-12-20",
-      "count": 0
+      "count": 25
     },
     {
       "date": "2026-12-21",
@@ -385,15 +385,19 @@
     },
     {
       "date": "2026-12-22",
-      "count": 11
+      "count": 106
     },
     {
       "date": "2026-12-23",
-      "count": 7
+      "count": 558
     },
     {
       "date": "2026-12-24",
-      "count": 0
+      "count": 21
+    },
+    {
+      "date": "2026-12-25",
+      "count": 8
     }
   ]
 }
