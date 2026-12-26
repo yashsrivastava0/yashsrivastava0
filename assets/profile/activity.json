@@ -1,12 +1,12 @@
 {
   "username": "yashsrivastava0",
   "source": "https://github.com/users/yashsrivastava0/contributions",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "window_start": "2026-10-05",
-  "window_end": "2026-12-25",
-  "total": 2105,
-  "active_days": 31,
-  "days_observed": 82,
+  "window_end": "2026-12-26",
+  "total": 2144,
+  "active_days": 32,
+  "days_observed": 83,
   "last_week_partial": true,
   "weekly": [
     {
@@ -66,8 +66,8 @@
     },
     {
       "start": "2026-12-21",
-      "end": "2026-12-25",
-      "count": 693
+      "end": "2026-12-26",
+      "count": 732
     }
   ],
   "daily": [
@@ -397,6 +397,10 @@
     },
     {
       "date": "2026-12-25",
+      "count": 39
+    },
+    {
+      "date": "2026-12-26",
       "count": 8
     }
   ]
